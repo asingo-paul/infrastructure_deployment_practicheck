@@ -1,1 +1,1 @@
-Full infrastructure comming soonls
+Full infrastructure comming soon!
